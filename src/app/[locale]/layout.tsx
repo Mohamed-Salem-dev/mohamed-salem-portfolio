@@ -128,6 +128,12 @@ export default async function LocaleLayout({
       className={`${inter.variable} ${readex.variable} ${cinzel.variable}`}
     >
       <body className="min-h-screen bg-bg text-fg antialiased">
+        <script
+          suppressHydrationWarning
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=localStorage.getItem('theme');var d=t==='dark'||((t===null||t==='system')&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',d);document.documentElement.style.colorScheme=d?'dark':'light';}catch(e){}`,
+          }}
+        />
         <ThemeProvider>
           <NextIntlClientProvider>
             <a href="#main" className="skip-link">
