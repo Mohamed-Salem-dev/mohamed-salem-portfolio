@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "title": "Mohamed Salem El-Sadik — Senior Frontend Engineer",
+    "description": "Senior Frontend Engineer with 7+ years building scalable, high-performance web applications with React.js, Next.js and TypeScript. Based in Cairo, Egypt."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Projects",
+    "education": "Education",
+    "contact": "Contact",
+    "languages": "Languages",
+    "downloadCv": "Download CV",
+    "primary": "Primary navigation",
+    "brandShort": "M.S",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "switchLanguage": "Switch language",
+    "toggleTheme": "Toggle color theme",
+    "themeLight": "Light theme",
+    "themeDark": "Dark theme",
+    "scrollToTop": "Back to top",
+    "skip": "Skip to content"
+  },
+  "hero": {
+    "availability": "Open to senior frontend opportunities",
+    "eyebrow": "Senior Frontend Engineer",
+    "nameFirst": "Mohamed Salem",
+    "nameLast": "El-Sadik",
+    "role": "Senior Frontend Engineer",
+    "technologies": "React.js · Next.js · TypeScript",
+    "intro": "Building scalable, high-performance, and user-focused web applications through modern frontend engineering.",
+    "viewProjects": "View Projects",
+    "downloadCv": "Download CV",
+    "contactMe": "Contact Me",
+    "scroll": "Scroll to explore",
+    "location": "Cairo, Egypt",
+    "portraitAlt": "Portrait of Mohamed Salem working with a laptop",
+    "portraitCaption": "Cairo, Egypt",
+    "videoMissing": "Cinematic background video pending"
+  },
+  "about": {
+    "label": "01 / About",
+    "heading": "Engineering with clarity, building with intent.",
+    "lead": "I'm a senior frontend engineer with more than seven years of professional experience creating responsive, scalable, and user-focused web applications.",
+    "paragraphs": [
+      "My work centers on React.js and Next.js, supported by TypeScript and modern frontend architecture. I translate product requirements into interfaces that feel considered, perform reliably, and remain maintainable as teams and products grow.",
+      "I've contributed to AI-related platforms, e-commerce products, government websites, and enterprise software for clients in Egypt and Saudi Arabia. I care about accessibility, performance, and the details that make an interface quietly effective.",
+      "I also use AI-assisted tools such as ChatGPT to accelerate coding, refactoring, review, and problem-solving — always validating the result against maintainability and real project constraints."
+    ],
+    "facts": [
+      { "value": "7+", "label": "Years of professional experience" },
+      { "value": "React", "label": "React.js & Next.js expertise" },
+      { "value": "EG / SA", "label": "Teams in Egypt and Saudi Arabia" }
+    ],
+    "portraitAlt": "Mohamed Salem at work with a laptop"
+  },
+  "stats": {
+    "label": "02 / At a glance",
+    "heading": "A career measured in craft, not buzzwords.",
+    "items": [
+      { "value": "7+", "label": "Years in frontend engineering" },
+      { "value": "04", "label": "Core engineering roles" },
+      { "value": "02", "label": "Markets: Egypt & Saudi Arabia" },
+      { "value": "AR", "label": "Arabic & English working languages" }
+    ],
+    "note": "Based on the professional history supplied for this portfolio."
+  },
+  "experience": {
+    "label": "03 / Experience",
+    "heading": "The path so far.",
+    "intro": "Four core roles across Cairo and Riyadh, spanning AI products, e-commerce, government platforms, and enterprise software.",
+    "present": "Present",
+    "additionalHeading": "Additional experience",
+    "responsibilities": "Key contributions"
+  },
+  "skills": {
+    "label": "04 / Skills",
+    "heading": "The toolkit behind the work.",
+    "intro": "A deliberately focused stack, chosen for clarity, performance, and long-term maintainability.",
+    "groups": {
+      "core": { "title": "Core Technologies" },
+      "frameworks": { "title": "Frameworks & Libraries" },
+      "architecture": { "title": "Architecture & Quality" },
+      "api": { "title": "API & Integration" },
+      "tools": { "title": "Tools & Workflow" },
+      "ai": { "title": "AI-Assisted Development" }
+    },
+    "aiNote": "AI assistants are used to accelerate work — never as a substitute for review, testing, or sound engineering judgement."
+  },
+  "projects": {
+    "label": "05 / Selected work",
+    "heading": "Work that speaks for itself.",
+    "intro": "A curated selection of real project interfaces from the existing public portfolio. Every screenshot shown here is an actual capture of the listed website.",
+    "featured": "Featured projects",
+    "more": "More work",
+    "experiments": "Personal experiments",
+    "experimentsNote": "Separate from professional client work.",
+    "viewLive": "Visit website",
+    "filterAll": "All",
+    "filterLabel": "Filter projects by category",
+    "categories": {
+      "ai": "AI",
+      "ecommerce": "E-commerce",
+      "government": "Government",
+      "corporate": "Web platforms",
+      "experiment": "Experiments"
+    },
+    "visitProject": "Open project"
+  },
+  "education": {
+    "label": "06 / Education",
+    "heading": "Where the foundation was laid.",
+    "intro": "A full-stack starting point, followed by a deliberate specialization in frontend engineering and React."
+  },
+  "languages": {
+    "label": "07 / Languages",
+    "heading": "Two languages, one clear conversation.",
+    "intro": "Working comfortably across Arabic and English teams and products."
+  },
+  "contact": {
+    "label": "08 / Contact",
+    "heading": "Let's build something considered.",
+    "intro": "For senior frontend roles, collaboration, or a conversation about a product you're building — get in touch.",
+    "downloadCv": "Download CV",
+    "direct": "Direct channels",
+    "email": "Email",
+    "phone": "Phone / WhatsApp",
+    "social": "Elsewhere",
+    "formTitle": "Or send a message",
+    "formIntro": "The form prepares a pre-filled email in your mail app — no data is stored or sent to a server.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "emailField": "Email",
+    "emailPlaceholder": "you@example.com",
+    "message": "Message",
+    "messagePlaceholder": "Tell me a little about what you're working on…",
+    "submit": "Prepare email",
+    "submitting": "Preparing…",
+    "successTitle": "Your email app is opening",
+    "successBody": "A pre-filled message is ready in your default mail client. Send it there to reach me.",
+    "errorTitle": "Couldn't open your mail app",
+    "errorBody": "Please try again, or email me directly at the address above.",
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address.",
+      "message": "Please write a message of at least 10 characters."
+    }
+  },
+  "footer": {
+    "tagline": "Senior Frontend Engineer — React.js, Next.js, TypeScript.",
+    "navigation": "Navigate",
+    "social": "Connect",
+    "backToTop": "Back to top",
+    "copyright": "© {year} Mohamed Salem El-Sadik. All rights reserved.",
+    "location": "Cairo, Egypt"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has moved.",
+    "backHome": "Back to home"
+  }
+}

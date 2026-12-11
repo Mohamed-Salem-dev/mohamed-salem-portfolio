@@ -1,0 +1,325 @@
+import type { Project } from "@/types/content";
+
+/**
+ * Screenshots and live URLs below were recovered from Mohamed Salem's existing
+ * public portfolio (mohamed-salem-dev.github.io/MohamedSalem). Descriptions are
+ * intentionally limited to facts supported by the supplied CV / portfolio.
+ */
+export const featuredProjects: Project[] = [
+  {
+    id: "7adas",
+    name: "7adas.ai",
+    image: "/images/projects/7adas-ai.webp",
+    imageAlt: {
+      en: "Screenshot of the 7adas.ai website interface",
+      ar: "لقطة شاشة لواجهة موقع 7adas.ai",
+    },
+    category: "ai",
+    description: {
+      en: "Interface for an AI-related platform developed during the recent phase of frontend work in Riyadh.",
+      ar: "واجهة لمنصة مرتبطة بالذكاء الاصطناعي طُوّرت خلال المرحلة الأخيرة من عمل تطوير الواجهات في الرياض.",
+    },
+    href: "https://7adas.ai/ar",
+    featured: true,
+  },
+  {
+    id: "wazin",
+    name: "Wazin",
+    image: "/images/projects/wazin-storefront.webp",
+    imageAlt: {
+      en: "Screenshot of a Wazin storefront interface",
+      ar: "لقطة شاشة لواجهة متجر على منصة Wazin",
+    },
+    category: "ecommerce",
+    description: {
+      en: "E-commerce platform enabling individuals and businesses to create, customize, and manage their online stores.",
+      ar: "منصة تجارة إلكترونية تتيح للأفراد والشركات إنشاء متاجرهم الإلكترونية وتخصيصها وإدارتها.",
+    },
+    technologies: ["React.js", "TypeScript", "Bootstrap"],
+    href: "https://wazin.sa/ar",
+    featured: true,
+  },
+  {
+    id: "ncpd",
+    name: "NCPD.gov.sa",
+    image: "/images/projects/ncpd-gov.webp",
+    imageAlt: {
+      en: "Screenshot of the NCPD government website",
+      ar: "لقطة شاشة للموقع الحكومي NCPD",
+    },
+    category: "government",
+    description: {
+      en: "Government platform delivered while working with Houya Software for Saudi clients.",
+      ar: "منصة حكومية تم تسليمها أثناء العمل مع Houya Software لصالح عملاء سعوديين.",
+    },
+    href: "https://ma.ncpd.gov.sa/",
+    featured: true,
+  },
+  {
+    id: "saudidates",
+    name: "SaudiDates.sa",
+    image: "/images/projects/saudi-dates.webp",
+    imageAlt: {
+      en: "Screenshot of the SaudiDates.sa website",
+      ar: "لقطة شاشة لموقع SaudiDates.sa",
+    },
+    category: "ecommerce",
+    description: {
+      en: "Saudi dates platform delivered as part of government, e-commerce, and content projects at Houya Software.",
+      ar: "منصة التمر السعودي تم تسليمها ضمن مشاريع التجارة الإلكترونية والمحتوى في Houya Software.",
+    },
+    href: "https://saudidates.sa/",
+    featured: true,
+  },
+  {
+    id: "krz",
+    name: "KRZ.sa",
+    image: "/images/projects/krz.webp",
+    imageAlt: {
+      en: "Screenshot of the KRZ.sa website",
+      ar: "لقطة شاشة لموقع KRZ.sa",
+    },
+    category: "corporate",
+    description: {
+      en: "Client website delivered during the Houya Software period in Cairo and Saudi Arabia.",
+      ar: "موقع عميل تم تسليمه خلال فترة العمل في Houya Software بالقاهرة والمملكة العربية السعودية.",
+    },
+    href: "https://krz.sa/",
+    featured: true,
+  },
+  {
+    id: "homeshave",
+    name: "Homeshave.sa",
+    image: "/images/projects/homes-have.webp",
+    imageAlt: {
+      en: "Screenshot of the Homeshave.sa website",
+      ar: "لقطة شاشة لموقع Homeshave.sa",
+    },
+    category: "corporate",
+    description: {
+      en: "Website interface preserved from the existing public portfolio of projects.",
+      ar: "واجهة موقع محفوظة من معرض المشاريع العام الحالي.",
+    },
+    href: "https://homeshave.sa/en",
+    featured: true,
+  },
+];
+
+export const additionalProjects: Project[] = [
+  {
+    id: "alsoliman",
+    name: "Alsoliman.com.sa",
+    image: "/images/projects/al-soliman.webp",
+    imageAlt: { en: "Alsoliman.com.sa website screenshot", ar: "لقطة شاشة لموقع Alsoliman.com.sa" },
+    category: "corporate",
+    description: {
+      en: "Website for Al-Sulaiman Real Estate Development Company.",
+      ar: "موقع شركة السليمان للتطوير العقاري.",
+    },
+    href: "https://alsoliman.com.sa/ar",
+  },
+  {
+    id: "alhusayni",
+    name: "Alhusayni.com",
+    image: "/images/projects/al-husayni.webp",
+    imageAlt: { en: "Alhusayni.com website screenshot", ar: "لقطة شاشة لموقع Alhusayni.com" },
+    category: "corporate",
+    description: {
+      en: "Client website from the existing portfolio archive.",
+      ar: "موقع عميل من أرشيف المعرض الحالي.",
+    },
+    href: "https://alhusayni.com/",
+  },
+  {
+    id: "juliat",
+    name: "Juliat-Divers.com",
+    image: "/images/projects/juliat-divers.webp",
+    imageAlt: { en: "Juliat-Divers website screenshot", ar: "لقطة شاشة لموقع Juliat-Divers" },
+    category: "corporate",
+    description: {
+      en: "Website for Juliat-Divers, Yachts and Cruises (freelance work).",
+      ar: "موقع Juliat-Divers لليخوت والرحلات البحرية (عمل مستقل).",
+    },
+    href: "https://juliet-divers.com/",
+  },
+  {
+    id: "stc",
+    name: "STC · Social Media We",
+    image: "/images/projects/stc-social-media.webp",
+    imageAlt: { en: "STC Social Media We website screenshot", ar: "لقطة شاشة لموقع STC Social Media We" },
+    category: "corporate",
+    description: {
+      en: "Website archived in the existing portfolio.",
+      ar: "موقع مؤرشف في المعرض الحالي.",
+    },
+    href: "https://stc.socialmediawe.com/",
+  },
+  {
+    id: "icbs",
+    name: "ICBSchools.com",
+    image: "/images/projects/icbs-schools.webp",
+    imageAlt: { en: "ICBSchools.com website screenshot", ar: "لقطة شاشة لموقع ICBSchools.com" },
+    category: "corporate",
+    description: {
+      en: "Website for ICBS Educational Foundation.",
+      ar: "موقع مؤسسة ICBS التعليمية.",
+    },
+    href: "https://icbschools.com/",
+  },
+  {
+    id: "mouzare",
+    name: "Mouzare.NCPD.sa",
+    image: "/images/projects/mouzare-ncpd.webp",
+    imageAlt: { en: "Mouzare NCPD website screenshot", ar: "لقطة شاشة لموقع Mouzare NCPD" },
+    category: "government",
+    description: {
+      en: "Government-related platform from the Houya Software period.",
+      ar: "منصة حكومية من فترة العمل في Houya Software.",
+    },
+    href: "https://mouzare.ncpd.gov.sa/",
+  },
+  {
+    id: "way14",
+    name: "Way14.com",
+    image: "/images/projects/way14.webp",
+    imageAlt: { en: "Way14 website screenshot", ar: "لقطة شاشة لموقع Way14" },
+    category: "corporate",
+    description: {
+      en: "Website for Way14 for Technical Production.",
+      ar: "موقع Way14 للإنتاج التقني.",
+    },
+    href: "http://way14.com/en",
+  },
+  {
+    id: "tsway14",
+    name: "Tsway14.com",
+    image: "/images/projects/tsway14.webp",
+    imageAlt: { en: "Tsway14 website screenshot", ar: "لقطة شاشة لموقع Tsway14" },
+    category: "corporate",
+    description: {
+      en: "Website archived in the existing portfolio.",
+      ar: "موقع مؤرشف في المعرض الحالي.",
+    },
+    href: "http://tsway14.com/",
+  },
+  {
+    id: "minysoft",
+    name: "MinySoft",
+    image: "/images/projects/minysoft.webp",
+    imageAlt: { en: "MinySoft website screenshot", ar: "لقطة شاشة لموقع MinySoft" },
+    category: "corporate",
+    description: {
+      en: "Website archived in the existing portfolio.",
+      ar: "موقع مؤرشف في المعرض الحالي.",
+    },
+    href: "http://minysoft-eg.com/ar",
+  },
+  {
+    id: "minysoft-sales",
+    name: "MinySoft Sales",
+    image: "/images/projects/minysoft-sales.webp",
+    imageAlt: { en: "MinySoft Sales website screenshot", ar: "لقطة شاشة لموقع MinySoft Sales" },
+    category: "corporate",
+    description: {
+      en: "Sales platform archived in the existing portfolio.",
+      ar: "منصة مبيعات مؤرشفة في المعرض الحالي.",
+    },
+    href: "https://sales.minysoft-eg.com/",
+  },
+  {
+    id: "wazin-auction",
+    name: "Wazin Auction",
+    image: "/images/projects/wazin-auction.webp",
+    imageAlt: { en: "Wazin Auction interface screenshot", ar: "لقطة شاشة لواجهة مزادات Wazin" },
+    category: "ecommerce",
+    description: {
+      en: "Auction interface archived in the existing portfolio.",
+      ar: "واجهة مزادات مؤرشفة في المعرض الحالي.",
+    },
+    href: "https://mohamed-salem-dev.github.io/Auction.wazin/",
+  },
+  {
+    id: "tamplus",
+    name: "Tamplus",
+    image: "/images/projects/tamplus.webp",
+    imageAlt: { en: "Tamplus interface screenshot", ar: "لقطة شاشة لواجهة Tamplus" },
+    category: "ecommerce",
+    description: {
+      en: "Interface archived in the existing portfolio.",
+      ar: "واجهة مؤرشفة في المعرض الحالي.",
+    },
+    href: "https://mohamed-salem-dev.github.io/tamplus/",
+  },
+];
+
+export const experiments: Project[] = [
+  {
+    id: "travel",
+    name: "Travel Demo",
+    image: "/images/projects/travel-demo.webp",
+    imageAlt: { en: "Travel demo screenshot", ar: "لقطة شاشة لتجربة السفر" },
+    category: "experiment",
+    description: {
+      en: "Personal front-end experiment.",
+      ar: "تجربة شخصية في تطوير الواجهات.",
+    },
+    href: "https://mohamed-salem-dev.github.io/Travel/",
+  },
+  {
+    id: "movies",
+    name: "Movies Demo",
+    image: "/images/projects/movies-demo.webp",
+    imageAlt: { en: "Movies demo screenshot", ar: "لقطة شاشة لتجربة الأفلام" },
+    category: "experiment",
+    description: {
+      en: "Personal front-end experiment.",
+      ar: "تجربة شخصية في تطوير الواجهات.",
+    },
+    href: "https://mohamed-salem-dev.github.io/Movies/",
+  },
+  {
+    id: "bakery",
+    name: "Bakery Demo",
+    image: "/images/projects/bakery-demo.webp",
+    imageAlt: { en: "Bakery demo screenshot", ar: "لقطة شاشة لتجربة المخبز" },
+    category: "experiment",
+    description: {
+      en: "Personal front-end experiment.",
+      ar: "تجربة شخصية في تطوير الواجهات.",
+    },
+    href: "https://mohamed-salem-dev.github.io/Bakery/",
+  },
+  {
+    id: "booking",
+    name: "Booking Demo",
+    image: "/images/projects/booking-demo.webp",
+    imageAlt: { en: "Booking demo screenshot", ar: "لقطة شاشة لتجربة الحجز" },
+    category: "experiment",
+    description: {
+      en: "Personal front-end experiment.",
+      ar: "تجربة شخصية في تطوير الواجهات.",
+    },
+    href: "https://mohamed-salem-dev.github.io/booking/",
+  },
+];
+
+export const profile = {
+  name: "Mohamed Salem El-Sadik",
+  nameAr: "محمد سالم الصاديق",
+  title: {
+    en: "Senior Frontend Engineer",
+    ar: "مهندس واجهات أمامية أول",
+  },
+  technologies: "React.js · Next.js · TypeScript",
+  location: {
+    en: "Cairo, Egypt",
+    ar: "القاهرة، مصر",
+  },
+  email: "Mohamed.Salem.dev@gmail.com",
+  phone: "+20 109 155 1442",
+  phoneHref: "tel:+201091551442",
+  whatsappHref: "https://wa.me/201091551442",
+  linkedin: "https://linkedin.com/in/mohamed-salem-dev/",
+  github: "https://github.com/Mohamed-Salem-dev",
+  cv: "/cv/mohamed-salem-cv.pdf",
+} as const;
