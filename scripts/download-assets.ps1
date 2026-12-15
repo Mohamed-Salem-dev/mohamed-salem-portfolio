@@ -17,7 +17,7 @@ function Get-Asset([string]$url, [string]$out) {
 }
 
 Get-Asset "$base/assets/images/Mohamed%20Salem.jpg" "$root\public\images\portrait\mohamed-salem-source.jpg"
-Get-Asset "$base/assets/file/Mohamed%20Salem.pdf" "$root\public\cv\mohamed-salem-cv-source.pdf"
+Get-Asset "$base/assets/file/Mohamed%20Salem.pdf" "$root\public\cv\Mohamed_Salem_Frontend_Engineer_cv-source.pdf"
 
 $files = @("7adas.png") + (1..40 | ForEach-Object { "$_.png" })
 foreach ($f in $files) {
@@ -27,4 +27,4 @@ foreach ($f in $files) {
 Write-Output "Downloaded files:"
 Get-ChildItem "$root\public\images\projects\_source" -File | Measure-Object | Select-Object -ExpandProperty Count
 Get-Item "$root\public\images\portrait\mohamed-salem-source.jpg" | Select-Object Name, Length
-Get-Item "$root\public\cv\mohamed-salem-cv-source.pdf" | Select-Object Name, Length
+Get-Item "$root\public\cv\Mohamed_Salem_Frontend_Engineer_cv-source.pdf" | Select-Object Name, Length

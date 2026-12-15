@@ -9,7 +9,7 @@ export const featuredProjects: Project[] = [
   {
     id: "7adas",
     name: "7adas.ai",
-    image: "/images/projects/7adas-ai.webp",
+    image: "/images/projects/7adas-ai.png",
     imageAlt: {
       en: "Screenshot of the 7adas.ai website interface",
       ar: "لقطة شاشة لواجهة موقع 7adas.ai",
@@ -20,6 +20,22 @@ export const featuredProjects: Project[] = [
       ar: "واجهة لمنصة مرتبطة بالذكاء الاصطناعي طُوّرت خلال المرحلة الأخيرة من عمل تطوير الواجهات في الرياض.",
     },
     href: "https://7adas.ai/ar",
+    featured: true,
+  },
+   {
+    id: "wakeb",
+    name: "wakeb.ai",
+    image: "/images/projects/wakeb.png",
+    imageAlt: {
+      en: "Screenshot of the wakeb.ai website interface",
+      ar: "لقطة شاشة لواجهة موقع wakeb.ai",
+    },
+    category: "ai",
+    description: {
+      en: "Interface for an AI-related platform developed during the recent phase of frontend work in Riyadh.",
+      ar: "واجهة لمنصة مرتبطة بالذكاء الاصطناعي طُوّرت خلال المرحلة الأخيرة من عمل تطوير الواجهات في الرياض.",
+    },
+    href: "https://wakeb.tech",
     featured: true,
   },
   {
@@ -321,5 +337,5 @@ export const profile = {
   whatsappHref: "https://wa.me/201091551442",
   linkedin: "https://linkedin.com/in/mohamed-salem-dev/",
   github: "https://github.com/Mohamed-Salem-dev",
-  cv: "/cv/mohamed-salem-cv.pdf",
+  cv: "/cv/Mohamed_Salem_Frontend_Engineer_cv.pdf",
 } as const;

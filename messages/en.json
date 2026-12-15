@@ -51,9 +51,18 @@
       "I also use AI-assisted tools such as ChatGPT to accelerate coding, refactoring, review, and problem-solving — always validating the result against maintainability and real project constraints."
     ],
     "facts": [
-      { "value": "7+", "label": "Years of professional experience" },
-      { "value": "React", "label": "React.js & Next.js expertise" },
-      { "value": "EG / SA", "label": "Teams in Egypt and Saudi Arabia" }
+      {
+        "value": "7+",
+        "label": "Years of professional experience"
+      },
+      {
+        "value": "React",
+        "label": "React.js & Next.js expertise"
+      },
+      {
+        "value": "EG / SA",
+        "label": "Teams in Egypt and Saudi Arabia"
+      }
     ],
     "portraitAlt": "Mohamed Salem at work with a laptop"
   },
@@ -61,10 +70,22 @@
     "label": "02 / At a glance",
     "heading": "A career measured in craft, not buzzwords.",
     "items": [
-      { "value": "7+", "label": "Years in frontend engineering" },
-      { "value": "04", "label": "Core engineering roles" },
-      { "value": "02", "label": "Markets: Egypt & Saudi Arabia" },
-      { "value": "AR", "label": "Arabic & English working languages" }
+      {
+        "value": "7+",
+        "label": "Years of Frontend Development Experience"
+      },
+      {
+        "value": "React",
+        "label": "Building Modern Web Applications with React.js and Next.js"
+      },
+      {
+        "value": "E2E",
+        "label": "From Frontend Architecture to Product Development"
+      },
+      {
+        "value": "AI",
+        "label": "Experience Developing AI-Powered Platforms and Products"
+      }
     ],
     "note": "Based on the professional history supplied for this portfolio."
   },
@@ -81,12 +102,24 @@
     "heading": "The toolkit behind the work.",
     "intro": "A deliberately focused stack, chosen for clarity, performance, and long-term maintainability.",
     "groups": {
-      "core": { "title": "Core Technologies" },
-      "frameworks": { "title": "Frameworks & Libraries" },
-      "architecture": { "title": "Architecture & Quality" },
-      "api": { "title": "API & Integration" },
-      "tools": { "title": "Tools & Workflow" },
-      "ai": { "title": "AI-Assisted Development" }
+      "core": {
+        "title": "Core Technologies"
+      },
+      "frameworks": {
+        "title": "Frameworks & Libraries"
+      },
+      "architecture": {
+        "title": "Architecture & Quality"
+      },
+      "api": {
+        "title": "API & Integration"
+      },
+      "tools": {
+        "title": "Tools & Workflow"
+      },
+      "ai": {
+        "title": "AI-Assisted Development"
+      }
     },
     "aiNote": "AI assistants are used to accelerate work — never as a substitute for review, testing, or sound engineering judgement."
   },

@@ -32,14 +32,33 @@ export function FeaturedProject({ project, index }: FeaturedProjectProps) {
               aria-label={`${t("visitProject")}: ${project.name}`}
             />
           ) : null}
-          <Image
-            src={project.image}
-            alt={localize(project.imageAlt, locale)}
-            fill
-            sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover object-top transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
-          />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+          <div
+            dir="ltr"
+            className="flex items-center gap-1.5 border-b border-line px-3 py-2"
+          >
+            <i className="h-2 w-2 rounded-full bg-fg/20" />
+            <i className="h-2 w-2 rounded-full bg-fg/20" />
+            <i className="h-2 w-2 rounded-full bg-accent" />
+            <span className="ms-2 truncate rounded bg-line/50 px-2 py-0.5 font-mono text-[10px] text-muted">
+              {/* {url.replace(/^https?:\/\//, "")} */}
+              hhh
+            </span>
+          </div>
+          <div
+            className={cn(
+              // "relative ",
+              // tall ? "aspect-[4/5]" : "aspect-[16/10]"
+            )}
+          >
+            <Image
+              src={project.image}
+              alt={localize(project.imageAlt, locale)}
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover object-top transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+          </div>
         </div>
       </div>
 
