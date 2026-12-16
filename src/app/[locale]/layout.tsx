@@ -10,6 +10,7 @@ import { SITE_URL } from "@/lib/site";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
+import { ChatWidget } from "@/components/layout/ChatWidget";
 import "../globals.css";
 
 const inter = localFont({
@@ -97,29 +98,6 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
-  const personSchema = {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    name: profile.name,
-    jobTitle: profile.title.en,
-    email: `mailto:${profile.email}`,
-    telephone: profile.phone,
-    url: SITE_URL,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Cairo",
-      addressCountry: "EG",
-    },
-    sameAs: [profile.linkedin, profile.github],
-    knowsAbout: [
-      "React.js",
-      "Next.js",
-      "TypeScript",
-      "JavaScript",
-      "Frontend engineering",
-    ],
-  };
-
   return (
     <html
       lang={locale}
@@ -142,6 +120,7 @@ export default async function LocaleLayout({
             <Navbar />
             {children}
             <Footer />
+            <ChatWidget />
           </NextIntlClientProvider>
         </ThemeProvider>
       </body>

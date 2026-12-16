@@ -1,5 +1,9 @@
 import { useTranslations } from "next-intl";
-import { additionalProjects, experiments, featuredProjects } from "@/content/projects";
+import {
+  additionalProjects,
+  experiments,
+  featuredProjects,
+} from "@/content/projects";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/animations/Reveal";
@@ -38,6 +42,8 @@ export function ProjectsSection() {
           </div>
         </Reveal>
 
+        {/* More work */}
+
         <div className="mt-8">
           <ProjectGallery projects={additionalProjects} />
         </div>
@@ -49,7 +55,9 @@ export function ProjectsSection() {
                 <h3 className="text-[clamp(1.5rem,2.6vw,2.1rem)] font-medium tracking-[-0.035em] text-fg">
                   {t("projects.experiments")}
                 </h3>
-                <p className="mt-2 text-sm text-muted">{t("projects.experimentsNote")}</p>
+                <p className="mt-2 text-sm text-muted">
+                  {t("projects.experimentsNote")}
+                </p>
               </div>
             </div>
           </div>

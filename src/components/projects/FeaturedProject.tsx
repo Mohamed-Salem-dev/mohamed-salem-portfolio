@@ -22,7 +22,7 @@ export function FeaturedProject({ project, index }: FeaturedProjectProps) {
       className="grid items-center gap-8 border-t border-line py-12 sm:py-16 lg:grid-cols-2 lg:gap-16 lg:py-20"
     >
       <div className={cn(reversed && "lg:order-2")}>
-        <div className="group relative aspect-[16/10] overflow-hidden rounded-2xl border border-line bg-surface-2">
+        <div className="group relative overflow-hidden rounded-2xl border border-line bg-surface-2">
           {project.href ? (
             <a
               href={project.href}
@@ -32,21 +32,23 @@ export function FeaturedProject({ project, index }: FeaturedProjectProps) {
               aria-label={`${t("visitProject")}: ${project.name}`}
             />
           ) : null}
+
           <div
             dir="ltr"
-            className="flex items-center gap-1.5 border-b border-line px-3 py-2"
+            className="relative z-20 flex items-center gap-1.5 border-b border-line bg-surface-2/10 px-3 py-3"
           >
             <i className="h-2 w-2 rounded-full bg-fg/20" />
             <i className="h-2 w-2 rounded-full bg-fg/20" />
             <i className="h-2 w-2 rounded-full bg-accent" />
+
             <span className="ms-2 truncate rounded bg-line/50 px-2 py-0.5 font-mono text-[10px] text-muted">
-              {/* {url.replace(/^https?:\/\//, "")} */}
-              hhh
+              {project.href?.replace(/^https?:\/\//, "")}
             </span>
           </div>
+
           <div
             className={cn(
-              // "relative ",
+              " relative w-full aspect-[16/10]",
               // tall ? "aspect-[4/5]" : "aspect-[16/10]"
             )}
           >
@@ -57,6 +59,7 @@ export function FeaturedProject({ project, index }: FeaturedProjectProps) {
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover object-top transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
             />
+
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
           </div>
         </div>
@@ -102,7 +105,10 @@ export function FeaturedProject({ project, index }: FeaturedProjectProps) {
             className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-fg link-underline hover:text-accent"
           >
             {t("viewLive")}
-            <ArrowUpRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
+            <ArrowUpRight
+              className="h-4 w-4 rtl:rotate-180"
+              aria-hidden="true"
+            />
           </a>
         ) : null}
       </div>

@@ -31,6 +31,27 @@ export function ProjectCard({ project, compact = false }: ProjectCardProps) {
             aria-label={`${t("visitProject")}: ${project.name}`}
           />
         ) : null}
+
+         <div
+            dir="ltr"
+            className="relative z-20 flex items-center gap-1.5 border-b border-line bg-surface-2/10 px-3 py-3"
+          >
+            <i className="h-2 w-2 rounded-full bg-fg/20" />
+            <i className="h-2 w-2 rounded-full bg-fg/20" />
+            <i className="h-2 w-2 rounded-full bg-accent" />
+
+            <span className="ms-2 truncate rounded bg-line/50 px-2 py-0.5 font-mono text-[10px] text-muted">
+              {project.href?.replace(/^https?:\/\//, "")}
+            </span>
+          </div>
+
+          <div
+            className={cn(
+              " relative w-full aspect-[16/10]",
+              // tall ? "aspect-[4/5]" : "aspect-[16/10]"
+            )}
+          >
+
         <Image
           src={project.image}
           alt={localize(project.imageAlt, locale)}
@@ -38,7 +59,8 @@ export function ProjectCard({ project, compact = false }: ProjectCardProps) {
           loading="lazy"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           className="object-cover object-top transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.05]"
-        />
+          />
+          </div>
       </div>
       <div className="flex items-start justify-between gap-3 p-4 sm:p-5">
         <div className="min-w-0">

@@ -2,7 +2,14 @@
 
 import { useTranslations } from "next-intl";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { CheckCircle2, Download, Mail, MessageCircle, TriangleAlert } from "lucide-react";
+import {
+  CheckCircle2,
+  Download,
+  Mail,
+  MessageCircle,
+  Send,
+  TriangleAlert,
+} from "lucide-react";
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { z } from "zod";
@@ -12,11 +19,13 @@ import { Button } from "@/components/ui/Button";
 import { SocialLinks } from "@/components/ui/SocialLinks";
 import { cn } from "@/lib/utils";
 
-type Status = "idle" | "loading" | "success" | "error";
+type Status = "idle" | "success" | "error";
+type Channel = "whatsapp" | "gmail";
 
 export function ContactSection() {
   const t = useTranslations("contact");
   const [status, setStatus] = useState<Status>("idle");
+  const [channel, setChannel] = useState<Channel>("whatsapp");
 
   const schema = z.object({
     name: z.string().trim().min(2, t("errors.name")),
@@ -36,19 +45,31 @@ export function ContactSection() {
     defaultValues: { name: "", email: "", message: "" },
   });
 
-  function onSubmit(values: FormValues) {
-    setStatus("loading");
+  function onSubmit(values: FormValues, selectedChannel: Channel) {
+    setStatus("idle");
 
     try {
-      const subject = `Portfolio enquiry — ${values.name}`;
-      const body = `${values.message}\n\n—\nName: ${values.name}\nEmail: ${values.email}`;
-      const href = `mailto:${profile.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const text = `${t("formSubject")} — ${values.name}\n\n${values.message}\n\n—\n${t("name")}: ${values.name}\n${t("emailField")}: ${values.email}`;
 
-      window.setTimeout(() => {
-        window.location.href = href;
-        setStatus("success");
-        reset();
-      }, 350);
+      const href =
+        selectedChannel === "whatsapp"
+          ? `${profile.whatsappHref}?text=${encodeURIComponent(text)}`
+          : `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}&su=${encodeURIComponent(t("formSubject") + " — " + values.name)}&body=${encodeURIComponent(text)}`;
+
+      // Use a synthetic anchor click to open a single new tab reliably.
+      // window.open(..., "noopener") can return null even when it succeeds,
+      // which previously triggered a fallback navigation in the current tab.
+      const link = document.createElement("a");
+      link.href = href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+
+      setChannel(selectedChannel);
+      setStatus("success");
+      reset();
     } catch {
       setStatus("error");
     }
@@ -73,7 +94,7 @@ export function ContactSection() {
             <h2 className="mt-7 text-[clamp(2rem,4vw,3.4rem)] font-medium leading-[1.12] tracking-[-0.04em] text-fg">
               {t("heading")}
             </h2>
-            <p className="mt-6 max-w-md text-[0.95rem] leading-[1.85] text-muted">
+            <p className="mt-6 max-w-md text-[0.95rem] leading-relaxed text-muted">
               {t("intro")}
             </p>
 
@@ -133,7 +154,11 @@ export function ContactSection() {
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-muted">{t("formIntro")}</p>
 
-            <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-8 space-y-5">
+            <form
+              onSubmit={handleSubmit((values) => onSubmit(values, "whatsapp"))}
+              noValidate
+              className="mt-8 space-y-5"
+            >
               <div>
                 <label htmlFor="contact-name" className="text-xs font-medium text-fg">
                   {t("name")}
@@ -197,16 +222,42 @@ export function ContactSection() {
                 ) : null}
               </div>
 
-              <Button type="submit" size="lg" disabled={status === "loading"} className="w-full sm:w-auto">
-                {status === "loading" ? t("submitting") : t("submit")}
-              </Button>
+              <div className="flex flex-col gap-3 sm:flex-row">
+                <Button
+                  type="button"
+                  size="lg"
+                  variant="outline"
+                  className="w-full sm:w-auto"
+                  onClick={handleSubmit((values) => {
+                    onSubmit(values, "whatsapp");
+                  })}
+                >
+                  <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  {t("submitWhatsapp")}
+                </Button>
+                <Button
+                  type="button"
+                  size="lg"
+                  className="w-full sm:w-auto"
+                  onClick={handleSubmit((values) => {
+                    onSubmit(values, "gmail");
+                  })}
+                >
+                  <Send className="h-4 w-4" aria-hidden="true" />
+                  {t("submitGmail")}
+                </Button>
+              </div>
 
               {status === "success" ? (
                 <div role="status" className="flex gap-3 rounded-xl border border-accent/40 bg-accent-soft p-4 text-sm">
                   <CheckCircle2 className="h-5 w-5 shrink-0 text-accent" aria-hidden="true" />
                   <div>
-                    <p className="font-medium text-fg">{t("successTitle")}</p>
-                    <p className="mt-1 text-muted">{t("successBody")}</p>
+                    <p className="font-medium text-fg">
+                      {channel === "whatsapp" ? t("successWhatsappTitle") : t("successGmailTitle")}
+                    </p>
+                    <p className="mt-1 text-muted">
+                      {channel === "whatsapp" ? t("successWhatsappBody") : t("successGmailBody")}
+                    </p>
                   </div>
                 </div>
               ) : null}

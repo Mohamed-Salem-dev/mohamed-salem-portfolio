@@ -163,7 +163,7 @@
     "phone": "Phone / WhatsApp",
     "social": "Elsewhere",
     "formTitle": "Or send a message",
-    "formIntro": "The form prepares a pre-filled email in your mail app — no data is stored or sent to a server.",
+    "formIntro": "Choose where to send your message: WhatsApp or Gmail. Nothing is stored on this site.",
     "name": "Name",
     "namePlaceholder": "Your name",
     "emailField": "Email",
@@ -175,12 +175,19 @@
     "successTitle": "Your email app is opening",
     "successBody": "A pre-filled message is ready in your default mail client. Send it there to reach me.",
     "errorTitle": "Couldn't open your mail app",
-    "errorBody": "Please try again, or email me directly at the address above.",
+    "errorBody": "Please try again, or contact me directly using the channels above.",
     "errors": {
       "name": "Please enter your name.",
       "email": "Please enter a valid email address.",
       "message": "Please write a message of at least 10 characters."
-    }
+    },
+    "formSubject": "Portfolio enquiry",
+    "submitWhatsapp": "Send via WhatsApp",
+    "submitGmail": "Send via Gmail",
+    "successWhatsappTitle": "WhatsApp is opening",
+    "successWhatsappBody": "Your message is ready to send in the chat. Press send there to reach me.",
+    "successGmailTitle": "Gmail is opening",
+    "successGmailBody": "A pre-filled email is ready in Gmail. Send it there to reach me."
   },
   "footer": {
     "tagline": "Senior Frontend Engineer — React.js, Next.js, TypeScript.",
@@ -194,5 +201,17 @@
     "title": "Page not found",
     "description": "The page you're looking for doesn't exist or has moved.",
     "backHome": "Back to home"
+  },
+  "chat": {
+    "button": "Ask me",
+    "open": "Open chat",
+    "close": "Close chat",
+    "title": "Ask about Mohamed",
+    "subtitle": "Portfolio assistant · replies instantly",
+    "greeting": "Hi! Ask me about Mohamed's experience, projects, skills, or how to contact him.",
+    "placeholder": "Type your question…",
+    "send": "Send message",
+    "typing": "Typing…",
+    "error": "Sorry, something went wrong. Please try again or use the contact form."
   }
 }

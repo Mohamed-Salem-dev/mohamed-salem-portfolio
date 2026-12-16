@@ -33,7 +33,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const stored = localStorage.getItem("theme");
     if (stored === "light" || stored === "dark" || stored === "system") {
-      setThemeState(stored);
+      queueMicrotask(() => setThemeState(stored));
     }
   }, []);
 

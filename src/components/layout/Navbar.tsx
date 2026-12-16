@@ -12,14 +12,11 @@ import { LocaleSwitcher } from "./LocaleSwitcher";
 import { MobileMenu } from "./MobileMenu";
 import { ThemeToggle } from "./ThemeToggle";
 import Image from "next/image";
-import { useTheme } from "next-themes";
 
 export function Navbar() {
   const t = useTranslations();
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState("home");
-const { resolvedTheme } = useTheme();
-const isDark = resolvedTheme === "dark";
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 32);
     onScroll();
