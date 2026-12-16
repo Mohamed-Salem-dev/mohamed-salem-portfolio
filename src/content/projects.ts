@@ -6,38 +6,40 @@ import type { Project } from "@/types/content";
  * intentionally limited to facts supported by the supplied CV / portfolio.
  */
 export const featuredProjects: Project[] = [
-  {
-    id: "7adas",
-    name: "7adas.ai",
-    image: "/images/projects/7adas-ai.png",
-    imageAlt: {
-      en: "Screenshot of the 7adas.ai website interface",
-      ar: "لقطة شاشة لواجهة موقع 7adas.ai",
-    },
-    category: "ai",
-    description: {
-      en: "Interface for an AI-related platform developed during the recent phase of frontend work in Riyadh.",
-      ar: "واجهة لمنصة مرتبطة بالذكاء الاصطناعي طُوّرت خلال المرحلة الأخيرة من عمل تطوير الواجهات في الرياض.",
-    },
-    href: "https://7adas.ai/ar",
-    featured: true,
+ 
+{
+  id: "7adas",
+  name: "7adas.ai",
+  image: "/images/projects/7adas-ai.png",
+  imageAlt: {
+    en: "7adas.ai corporate website showcasing its enterprise AI platform, intelligent agents, connected products, and integrated artificial intelligence ecosystem.",
+    ar: "لقطة شاشة للموقع الرسمي لشركة الحدس السابع، تعرض منصة الذكاء المؤسسي والوكلاء الذكيين ومنظومة المنتجات والحلول المتكاملة للذكاء الاصطناعي.",
   },
-   {
-    id: "wakeb",
-    name: "wakeb.ai",
-    image: "/images/projects/wakeb.png",
-    imageAlt: {
-      en: "Screenshot of the wakeb.ai website interface",
-      ar: "لقطة شاشة لواجهة موقع wakeb.ai",
-    },
-    category: "ai",
-    description: {
-      en: "Interface for an AI-related platform developed during the recent phase of frontend work in Riyadh.",
-      ar: "واجهة لمنصة مرتبطة بالذكاء الاصطناعي طُوّرت خلال المرحلة الأخيرة من عمل تطوير الواجهات في الرياض.",
-    },
-    href: "https://wakeb.tech",
-    featured: true,
+  category: "ai",
+  description: {
+    en: "A Saudi enterprise AI company presenting an integrated ecosystem of intelligent products and solutions. Its platform, Aql Alhadas, brings together enterprise knowledge, AI agents, workflow automation, and connected business systems to support smarter organizational operations.",
+    ar: "موقع شركة سعودية متخصصة في الذكاء الاصطناعي للمؤسسات، يعرض منظومة متكاملة من المنتجات والحلول الذكية. وتجمع منصتها «عقل الحدس» بين المعرفة المؤسسية والوكلاء الذكيين وأتمتة سير العمل وربط أنظمة الأعمال لدعم عمليات أكثر ذكاءً وكفاءة.",
   },
+  href: "https://7adas.ai/ar",
+  featured: true,
+},
+{
+  id: "wakeb",
+  name: "WAKEB",
+  image: "/images/projects/wakeb.png",
+  imageAlt: {
+    en: "WAKEB corporate website showcasing artificial intelligence solutions, machine learning, data technologies, and advanced digital services.",
+    ar: "لقطة شاشة للموقع الرسمي لشركة واكب، تعرض حلول الذكاء الاصطناعي وتعلم الآلة وتقنيات البيانات والخدمات الرقمية المتقدمة.",
+  },
+  category: "ai",
+  description: {
+    en: "A technology company specializing in artificial intelligence, machine learning, cognitive computing, and digital transformation. Its portfolio spans AI-powered applications, data solutions, autonomous technologies, cloud services, and customized enterprise solutions for government and private-sector organizations.",
+    ar: "موقع شركة واكب، المتخصصة في الذكاء الاصطناعي وتعلم الآلة والحوسبة الإدراكية والتحول الرقمي. تستعرض الشركة مجموعة واسعة من الحلول، تشمل التطبيقات المدعومة بالذكاء الاصطناعي وتقنيات البيانات والأنظمة الذاتية والخدمات السحابية والحلول التقنية المخصصة للقطاعين الحكومي والخاص.",
+  },
+  href: "https://wakeb.tech",
+  featured: true,
+},
+
   {
     id: "wazin",
     name: "Wazin",
