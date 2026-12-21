@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Mohamed Salem El-Sadik — Senior Frontend Engineer",
-    "description": "Senior Frontend Engineer with 7+ years building scalable, high-performance web applications with React.js, Next.js and TypeScript. Based in Cairo, Egypt."
+    "title": "Mohamed Salem | Senior Frontend Engineer | React.js, Next.js, TypeScript",
+    "description": "Mohamed Salem is a Senior Frontend Engineer based in Cairo, Egypt with 7+ years of experience building scalable, high-performance web applications using React.js, Next.js, TypeScript, and modern frontend architecture. Open to senior and remote frontend opportunities."
   },
   "nav": {
     "home": "Home",
@@ -27,7 +27,7 @@
   },
   "hero": {
     "availability": "Open to senior frontend opportunities",
-    "eyebrow": "Senior Frontend Engineer",
+    "eyebrow": "Senior Frontend Engineer · React.js · Next.js · TypeScript",
     "nameFirst": "Mohamed Salem",
     "nameLast": "El-Sadik",
     "role": "Senior Frontend Engineer",
@@ -38,7 +38,7 @@
     "contactMe": "Contact Me",
     "scroll": "Scroll to explore",
     "location": "Cairo, Egypt",
-    "portraitAlt": "Portrait of Mohamed Salem working with a laptop",
+    "portraitAlt": "Portrait of Mohamed Salem, Senior Frontend Engineer based in Cairo, Egypt",
     "portraitCaption": "Cairo, Egypt",
     "videoMissing": "Cinematic background video pending"
   },
@@ -65,7 +65,7 @@
         "label": "Teams in Egypt and Saudi Arabia"
       }
     ],
-    "portraitAlt": "Mohamed Salem at work with a laptop"
+    "portraitAlt": "Mohamed Salem, Senior Frontend Engineer, working at a laptop"
   },
   "stats": {
     "label": "02 / At a glance",
@@ -191,7 +191,7 @@
     "successGmailBody": "A pre-filled email is ready in Gmail. Send it there to reach me."
   },
   "footer": {
-    "tagline": "Senior Frontend Engineer — React.js, Next.js, TypeScript.",
+    "tagline": "Senior Frontend Engineer — React.js, Next.js, TypeScript. Cairo, Egypt.",
     "navigation": "Navigate",
     "social": "Connect",
     "backToTop": "Back to top",

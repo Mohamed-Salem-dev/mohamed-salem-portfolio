@@ -23,13 +23,13 @@ export function HeroSection() {
         alt=""
         fill
         priority
-        sizes="10000vw"
+        sizes="6000vw"
         className="absolute inset-0 h-full rtl:rotate-y-180 w-[60%] object-cover lg:object-[0%_43%] object-[73%]"
         aria-hidden="true"
       />
 
       <div
-        className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/55 to-black/20 rtl:bg-gradient-to-l"
+        className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/20 to-black/10 rtl:bg-gradient-to-l"
         aria-hidden="true"
       />
       <div

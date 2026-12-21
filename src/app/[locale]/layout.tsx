@@ -5,8 +5,10 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import { profile } from "@/content/projects";
-import { SITE_URL } from "@/lib/site";
+import type { Locale } from "@/types/content";
+import { SITE_URL, personName } from "@/lib/site";
+import { createSeoGraph } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -53,13 +55,43 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
   const canonical = `${SITE_URL}/${locale}`;
+  const ogImage = "/images/og/mohamed-salem-og.jpg";
 
   return {
     metadataBase: new URL(SITE_URL),
-    title: t("title"),
+    title: {
+      default: t("title"),
+      template: `%s | ${personName}`,
+    },
     description: t("description"),
-    applicationName: profile.name,
-    authors: [{ name: profile.name }],
+    applicationName: personName,
+    authors: [{ name: personName, url: SITE_URL }],
+    creator: personName,
+    publisher: personName,
+    keywords:
+      locale === "ar"
+        ? [
+            "محمد سالم",
+            "مهندس واجهات أمامية أول",
+            "مطور React",
+            "مطور Next.js",
+            "مطور TypeScript",
+            "هندسة واجهات أمامية",
+            "مصر",
+            "القاهرة",
+          ]
+        : [
+            "Mohamed Salem",
+            "Senior Frontend Engineer",
+            "Frontend Developer",
+            "React.js Developer",
+            "Next.js Developer",
+            "TypeScript Developer",
+            "Frontend Engineer in Egypt",
+            "Remote Frontend Developer",
+            "Frontend Architecture",
+            "Cairo Egypt",
+          ],
     icons: {
       icon: "/icons/MS-icon.png",
       shortcut: "/icons/MS-icon.png",
@@ -67,23 +99,59 @@ export async function generateMetadata({
     },
     alternates: {
       canonical,
-      languages: { en: "/en", ar: "/ar" },
+      languages: {
+        en: `${SITE_URL}/en`,
+        ar: `${SITE_URL}/ar`,
+        "x-default": `${SITE_URL}/en`,
+      },
     },
     openGraph: {
-      type: "website",
+      type: "profile",
       locale: locale === "ar" ? "ar_EG" : "en_US",
       alternateLocale: locale === "ar" ? "en_US" : "ar_EG",
       url: canonical,
-      siteName: profile.name,
+      siteName: personName,
       title: t("title"),
       description: t("description"),
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: locale === "ar"
+            ? "محمد سالم - مهندس واجهات أمامية أول"
+            : "Mohamed Salem - Senior Frontend Engineer",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt:
+            locale === "ar"
+              ? "محمد سالم - مهندس واجهات أمامية أول"
+              : "Mohamed Salem - Senior Frontend Engineer",
+        },
+      ],
     },
-    robots: { index: true, follow: true },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    category: "technology",
   };
 }
 
@@ -98,6 +166,13 @@ export default async function LocaleLayout({
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
 
+  const t = await getTranslations({ locale, namespace: "meta" });
+  const structuredData = createSeoGraph({
+    locale: locale as Locale,
+    title: t("title"),
+    description: t("description"),
+  });
+
   return (
     <html
       lang={locale}
@@ -105,6 +180,9 @@ export default async function LocaleLayout({
       suppressHydrationWarning
       className={`${inter.variable} ${readex.variable} ${cinzel.variable}`}
     >
+      <head>
+        <JsonLd data={structuredData} />
+      </head>
       <body className="min-h-screen bg-bg text-fg antialiased">
         <script
           suppressHydrationWarning

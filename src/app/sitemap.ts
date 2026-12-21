@@ -9,7 +9,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: locale === routing.defaultLocale ? 1 : 0.9,
     alternates: {
-      languages: { en: `${SITE_URL}/en`, ar: `${SITE_URL}/ar` },
+      languages: {
+        en: `${SITE_URL}/en`,
+        ar: `${SITE_URL}/ar`,
+        "x-default": `${SITE_URL}/en`,
+      },
     },
   }));
 }

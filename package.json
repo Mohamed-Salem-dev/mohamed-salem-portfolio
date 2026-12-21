@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "assets:optimize": "node scripts/optimize-assets.mjs"
+    "assets:optimize": "node scripts/optimize-assets.mjs",
+    "assets:og": "node scripts/generate-og-image.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

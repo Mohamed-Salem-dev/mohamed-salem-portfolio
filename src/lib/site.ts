@@ -4,6 +4,20 @@ export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
   "http://localhost:3000";
 
+export const PREVIOUS_PORTFOLIO_URL =
+  "https://mohamed-salem-dev.github.io/MohamedSalem/";
+
+export const personName = "Mohamed Salem";
+/** Legal/full name used as a structured-data alternate name and in the footer. */
+export const personLegalName = profile.name;
+export const personJobTitle = "Senior Frontend Engineer";
+
+export const sameAsLinks = [
+  profile.linkedin,
+  profile.github,
+  PREVIOUS_PORTFOLIO_URL,
+] as const;
+
 export const navItems = [
   { id: "home", labelKey: "nav.home" },
   { id: "about", labelKey: "nav.about" },
