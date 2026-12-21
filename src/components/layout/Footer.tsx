@@ -1,4 +1,4 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { ArrowUp, MapPin } from "lucide-react";
 import { profile } from "@/content/projects";
 import { navItems, socialLinks } from "@/lib/site";
@@ -7,6 +7,7 @@ import Image from "next/image";
 
 export function Footer() {
   const t = useTranslations();
+  const locale = useLocale();
   const year = new Date().getFullYear();
 
   return (
@@ -28,7 +29,7 @@ export function Footer() {
                   className="object-contain object-left"
                 />
               </span>
-              <span>{profile.name}</span>
+              <span>{locale === "ar" ? profile.nameAr : profile.name}</span>
             </a>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted">
               {t("footer.tagline")}

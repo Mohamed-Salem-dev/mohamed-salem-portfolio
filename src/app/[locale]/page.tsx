@@ -5,6 +5,7 @@ import { StatsSection } from "@/components/sections/StatsSection";
 import { ExperienceSection } from "@/components/sections/ExperienceSection";
 import { SkillsSection } from "@/components/sections/SkillsSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
+import { ClientsSection } from "@/components/sections/ClientsSection";
 import { EducationSection } from "@/components/sections/EducationSection";
 import { LanguagesSection } from "@/components/sections/LanguagesSection";
 import { ContactSection } from "@/components/sections/ContactSection";
@@ -25,6 +26,7 @@ export default async function HomePage({
       <ExperienceSection />
       <SkillsSection />
       <ProjectsSection />
+      <ClientsSection />
       <EducationSection />
       <LanguagesSection />
       <ContactSection />

@@ -10,6 +10,7 @@ export const navItems = [
   { id: "experience", labelKey: "nav.experience" },
   { id: "skills", labelKey: "nav.skills" },
   { id: "projects", labelKey: "nav.projects" },
+  { id: "clients", labelKey: "nav.clients" },
   { id: "education", labelKey: "nav.education" },
   { id: "contact", labelKey: "nav.contact" },
 ] as const;

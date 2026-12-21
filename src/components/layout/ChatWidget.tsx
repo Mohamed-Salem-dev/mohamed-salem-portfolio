@@ -15,6 +15,7 @@ const QUICK_PROMPTS: Record<"en" | "ar", string[]> = {
 export function ChatWidget() {
   const t = useTranslations("chat");
   const locale = useLocale() === "ar" ? "ar" : "en";
+  const isAr = locale === "ar";
   const [open, setOpen] = useState(false);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
@@ -69,7 +70,12 @@ export function ChatWidget() {
   }
 
   return (
-    <div className="fixed inset-x-4 bottom-4 z-[60] flex flex-col items-end gap-3 sm:inset-x-auto sm:bottom-6 sm:right-6">
+    <div
+      className={cn(
+        "fixed inset-x-4 bottom-4 z-[60] flex flex-col gap-3 sm:inset-x-auto sm:bottom-6",
+        isAr ? "items-start sm:left-6 sm:right-auto" : "items-end sm:right-6",
+      )}
+    >
       {open ? (
         <div className="flex h-[min(70vh,34rem)] w-full max-w-[24rem] flex-col overflow-hidden rounded-[1.5rem] border border-line bg-surface text-fg shadow-[0_24px_80px_-24px_rgba(0,0,0,0.55)]">
           <div className="flex items-center justify-between gap-3 border-b border-line bg-bg px-5 py-4">

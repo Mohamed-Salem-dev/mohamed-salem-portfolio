@@ -22,7 +22,8 @@
     "themeLight": "Light theme",
     "themeDark": "Dark theme",
     "scrollToTop": "Back to top",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "clients": "Clients"
   },
   "hero": {
     "availability": "Open to senior frontend opportunities",
@@ -144,17 +145,17 @@
     "visitProject": "Open project"
   },
   "education": {
-    "label": "06 / Education",
+    "label": "07 / Education",
     "heading": "Where the foundation was laid.",
     "intro": "A full-stack starting point, followed by a deliberate specialization in frontend engineering and React."
   },
   "languages": {
-    "label": "07 / Languages",
+    "label": "08 / Languages",
     "heading": "Two languages, one clear conversation.",
     "intro": "Working comfortably across Arabic and English teams and products."
   },
   "contact": {
-    "label": "08 / Contact",
+    "label": "09 / Contact",
     "heading": "Let's build something considered.",
     "intro": "For senior frontend roles, collaboration, or a conversation about a product you're building — get in touch.",
     "downloadCv": "Download CV",
@@ -213,5 +214,10 @@
     "send": "Send message",
     "typing": "Typing…",
     "error": "Sorry, something went wrong. Please try again or use the contact form."
+  },
+  "clients": {
+    "label": "06 / Companies & Clients",
+    "heading": "Trusted by teams and brands.",
+    "intro": "Companies and platforms I collaborated with across products, platforms, and digital experiences."
   }
 }

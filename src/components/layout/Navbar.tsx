@@ -12,9 +12,11 @@ import { LocaleSwitcher } from "./LocaleSwitcher";
 import { MobileMenu } from "./MobileMenu";
 import { ThemeToggle } from "./ThemeToggle";
 import Image from "next/image";
+import { useLocale } from "next-intl";
 
 export function Navbar() {
   const t = useTranslations();
+  const locale = useLocale();
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState("home");
   useEffect(() => {
@@ -98,9 +100,9 @@ export function Navbar() {
 <span
   className={cn(
     "hidden sm:inline-block",
-    "font-[family-name:var(--font-cinzel)]",
-    "text-sm sm:text-base md:text-lg",
-    "font-semibold uppercase tracking-[0.06em]",
+    locale === "ar"
+      ? "font-[family-name:var(--font-readex)] text-sm sm:text-base md:text-lg font-semibold tracking-[0.01em]"
+      : "font-[family-name:var(--font-cinzel)] text-sm sm:text-base md:text-lg font-semibold uppercase tracking-[0.06em]",
     "bg-clip-text",
   )}
   style={{
@@ -111,7 +113,7 @@ export function Navbar() {
     WebkitTextFillColor: "transparent",
   }}
 >
-  MOHAMED SALEM
+  {locale === "ar" ? "محمد سالم" : "MOHAMED SALEM"}
 </span>
 
 
